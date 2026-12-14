@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "0.3.2",
+      "date": "2026-12-14",
+      "changes": [
+        { "text": "New app icon." },
+        {
+          "text": "Top Gear: tooltips of Venomforged copies show the item level they were simmed at."
+        }
+      ]
+    },
+    {
       "version": "0.3.1",
       "date": "2026-11-14",
       "changes": [
