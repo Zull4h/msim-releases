@@ -28,8 +28,8 @@ by slot, with the new items marked.
 
 ## Droptimizer: which boss to kill first
 
-Ranks this season's raid and Mythic+ drops for your character, by difficulty and upgrade level, and sums them
-up per boss: the best drop, the expected value of a kill and a priority.
+Ranks this season's raid, Mythic+, Delve and Prey drops for your character, by difficulty and upgrade level,
+and sums them up per boss: the best drop, the expected value of a kill and a priority.
 
 ![Droptimizer: the best drop and what each boss is worth](images/droptimizer.png)
 
@@ -55,7 +55,7 @@ Your DPS with a full report: damage by ability, DPS over the fight with Bloodlus
    type `/simc` and copy the text.
 3. Paste it into MSIM and start a Quick Sim, Top Gear or Droptimizer.
 
-On first start MSIM downloads the official SimulationCraft build (~115 MB) and the item data (~55 MB).
+On first start MSIM downloads the official SimulationCraft build (~115 MB) and the item data (~3 MB).
 After that sims run offline. MSIM updates itself: a new version shows up in the top bar.
 
 ## Questions
@@ -85,7 +85,7 @@ MSIM sims the combinations in stages and drops the clearly worse ones early, so 
 <details>
 <summary><b>What's not supported yet?</b></summary>
 <br>
-Retail only, English interface, one character per run. Sockets on Droptimizer drops are simmed empty.
+Retail only, one character per run, interface in English and Russian. Sockets on Droptimizer drops are simmed empty.
 </details>
 
 ## Credits

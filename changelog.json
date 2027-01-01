@@ -1,6 +1,35 @@
 {
   "releases": [
     {
+      "version": "0.3.3",
+      "date": "2027-01-01",
+      "changes": [
+        {
+          "text": "Corrected for patch 12.1.7, so run these again: Top Gear and the Droptimizer left out Fury's second two-hander, and raid drops from Entombed Sentinels, Vashnik, Nymrissa and Kith'ix (and The Coiled Altar and Ula'tek on Mythic) had the wrong item level.",
+          "always": true
+        },
+        { "text": "MSIM in Russian. It follows the language of Windows; change it in Settings → Language." },
+        {
+          "text": "New Omnium Folio tab (in \"More\"): the best set of runes for your character, and what each rune is worth."
+        },
+        {
+          "text": "Droptimizer: Delves and Prey as sources, the raid Great Vault, and only the weapon types your spec gets as loot."
+        },
+        { "text": "Top Gear: crest upgrades cost half once your warband has the achievement for it." },
+        {
+          "text": "Characters and reports saved before 12.1.7 can be simmed again. What no longer works (outdated talents, missing runes) is marked, with what to do about it."
+        },
+        {
+          "text": "A character imported from the Armory says that its Omnium Folio runes are missing: its DPS comes out about 6 % low. Paste a /simc export to include them."
+        },
+        { "text": "Reports name abilities, buffs and cooldowns in the game language." },
+        {
+          "text": "SimulationCraft and the item data update themselves when MSIM starts, and a SimulationCraft download is checked before it is installed."
+        },
+        { "text": "Fixed: closing MSIM during a sim left SimulationCraft running in the background." }
+      ]
+    },
+    {
       "version": "0.3.2",
       "date": "2026-12-14",
       "changes": [
