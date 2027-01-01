@@ -1,0 +1,16 @@
+{
+  "builds": [
+    {
+      "file": "simc-1205.01.ac79c0f-win64.7z",
+      "sha256": "65263dc2b703e2e7ef324c55e151f2cd9b63684934494d156bbe93aa718ec3a6",
+      "size": 120895947,
+      "uploaded": "Tue, 11 Aug 2026 02:16:54 GMT"
+    },
+    {
+      "file": "simc-1210.01.a5748df-win64.7z",
+      "sha256": "ebf751f778919726fdeace604b4ca365a9976b14c0a50d834f33ae03c1419df1",
+      "size": 121350799,
+      "uploaded": "Fri, 01 Jan 2027 04:56:50 GMT"
+    }
+  ]
+}
