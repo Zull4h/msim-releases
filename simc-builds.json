@@ -11,6 +11,12 @@
       "sha256": "ebf751f778919726fdeace604b4ca365a9976b14c0a50d834f33ae03c1419df1",
       "size": 121350799,
       "uploaded": "Fri, 01 Jan 2027 04:56:50 GMT"
+    },
+    {
+      "file": "simc-1210.01.0ab75ce-win64.7z",
+      "sha256": "f7f0201e0a437758f8e1f1d312829f346328e28edb3475fb72643229109f01c7",
+      "size": 121359393,
+      "uploaded": "Sat, 02 Jan 2027 04:14:28 GMT"
     }
   ]
 }
